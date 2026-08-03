@@ -1,0 +1,187 @@
+.reservas-header{
+
+background:#0b3d2e;
+
+color:white;
+
+padding:70px 10%;
+
+text-align:center;
+
+}
+
+
+
+.reservas-header h2{
+
+color:white;
+
+font-size:42px;
+
+margin-bottom:20px;
+
+}
+
+
+
+.reservas-header p{
+
+font-size:20px;
+
+}
+
+
+
+
+
+
+.formulario{
+
+padding:60px 10%;
+
+display:flex;
+
+justify-content:center;
+
+}
+
+
+
+form{
+
+background:white;
+
+padding:40px;
+
+width:600px;
+
+border-radius:20px;
+
+box-shadow:0 5px 20px rgba(0,0,0,0.2);
+
+}
+
+
+
+
+
+.campo{
+
+display:flex;
+
+flex-direction:column;
+
+margin-bottom:20px;
+
+}
+
+
+
+.campo label{
+
+font-weight:bold;
+
+margin-bottom:8px;
+
+color:#0b3d2e;
+
+}
+
+
+
+
+.campo input,
+.campo select,
+.campo textarea{
+
+
+padding:15px;
+
+border:1px solid #ccc;
+
+border-radius:10px;
+
+font-size:16px;
+
+
+}
+
+
+
+.campo textarea{
+
+height:120px;
+
+resize:none;
+
+}
+
+
+
+
+
+form button{
+
+
+background:#0b3d2e;
+
+color:white;
+
+border:none;
+
+padding:15px 40px;
+
+font-size:18px;
+
+border-radius:30px;
+
+cursor:pointer;
+
+
+}
+
+
+
+form button:hover{
+
+background:#d4af37;
+
+}
+
+
+
+
+
+
+.reserva-info{
+
+
+background:white;
+
+padding:50px 10%;
+
+text-align:center;
+
+}
+
+
+
+
+.reserva-info h2{
+
+color:#0b3d2e;
+
+margin-bottom:25px;
+
+}
+
+
+
+
+.info-reserva p{
+
+font-size:18px;
+
+margin:10px;
+
+}
